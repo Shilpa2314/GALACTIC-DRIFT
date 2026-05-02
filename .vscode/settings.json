@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "*.tcc": "cpp",
+        "graphics.h": "c",
+        "cstdlib": "cpp",
+        "new": "cpp"
+    },
+
+    "C_Cpp.default.includePath": [
+        "include",
+        "C:/MinGW64/include",
+        "C:/MinGW64/lib"
+    ],
+
+    "C_Cpp.default.compilerPath": "C:/MinGW/bin/g++.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64"
+}
